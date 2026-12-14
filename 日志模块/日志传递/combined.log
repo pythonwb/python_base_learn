@@ -1,0 +1,5 @@
+[12:57:13] module_a     INFO     模块A开始执行
+[12:57:13] module_a.module_b DEBUG    模块B详细调试信息
+[12:57:13] module_a.module_b INFO     模块B执行操作
+[12:57:13] module_a.module_b WARNING  模块B发出警告
+[12:57:13] module_a     INFO     模块A结束执行

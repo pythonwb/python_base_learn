@@ -1,0 +1,3603 @@
+{
+  "code": 0,
+  "data": {
+    "has_more": true,
+    "res_source": 1,
+    "list": [
+      {
+        "author_base": {
+          "uid": "1000001260",
+          "author_id": 0,
+          "nickname": "示例用户0042",
+          "avatar": "",
+          "fans_num": 214680,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001261"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆",
+            "服饰内衣"
+          ],
+          "dark_horse": "",
+          "contact_icon": "可在达人主页查看联系方式",
+          "high_reply": "",
+          "invitation_status": 5,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": true,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 329723,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 7500,
+          "video_sale_high": 10000,
+          "watching_times": 5914834,
+          "all_video_num_30d": 4
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 1,
+            "value": "30%",
+            "price_type": 1
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 500000,
+          "sale_d30_high": 750000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 94.5022740804003
+          },
+          "fans_score": {
+            "score": 88.29367842468334
+          },
+          "product_score": {
+            "score": 96.8877480705803
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000,
+            "sale_high": 2500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 11,
+          "order_low": 0,
+          "order_high": 25,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "多用一个妆前面霜 底妆能服帖这么多？！#拯救大干皮 #底妆 #妆前乳 #卡粉",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-12"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001262",
+          "author_id": 0,
+          "nickname": "示例用户0043",
+          "avatar": "",
+          "fans_num": 1512903,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001263"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 5,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": true,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 0,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 5000,
+          "video_sale_high": 7500,
+          "watching_times": 2584776,
+          "all_video_num_30d": 0
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 100000,
+          "sale_d30_high": 250000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 87.48736822826241
+          },
+          "fans_score": {
+            "score": 81.01112938972392
+          },
+          "product_score": {
+            "score": 86.96327320413121
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000,
+            "sale_high": 2500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 10,
+          "order_low": 25,
+          "order_high": 50,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "养成这几个习惯 莫名其妙就瘦了..#减肥 #变美",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-25"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001264",
+          "author_id": 0,
+          "nickname": "示例用户0044",
+          "avatar": "",
+          "fans_num": 519701,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001265"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 176147,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 5000,
+          "video_sale_high": 7500,
+          "watching_times": 1667365,
+          "all_video_num_30d": 2
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 100000,
+          "sale_d30_high": 250000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 90.30541452888457
+          },
+          "fans_score": {
+            "score": 80.83514550392148
+          },
+          "product_score": {
+            "score": 93.36247467224901
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 250,
+            "sale_high": 500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 4,
+          "order_low": 0,
+          "order_high": 25,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "好东西有很多，能火十几年的很少啊！#春夏定妆 #UD定妆喷雾 #胶水底妆 #测评",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-24"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001266",
+          "author_id": 0,
+          "nickname": "示例用户0045",
+          "avatar": "",
+          "fans_num": 632538,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001267"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "服饰内衣",
+            "个护家清"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率中"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 117153,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 25000,
+          "video_sale_high": 50000,
+          "watching_times": 15049011,
+          "all_video_num_30d": 6
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 1000000,
+          "sale_d30_high": 2500000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 86.48258713707895
+          },
+          "fans_score": {
+            "score": 94.15810108651068
+          },
+          "product_score": {
+            "score": 74.50500390400046
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 2500,
+            "sale_high": 5000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 10,
+          "order_low": 25,
+          "order_high": 50,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "真的6炸了！从没有觉得卷发这么容易！#自动卷发棒 #卷发教程 #发型",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001268",
+          "author_id": 0,
+          "nickname": "示例用户0046",
+          "avatar": "",
+          "fans_num": 25953,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001269"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "无回复"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 20730,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 10000,
+          "video_sale_high": 25000,
+          "watching_times": 8853497,
+          "all_video_num_30d": 9
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 500000,
+          "sale_d30_high": 750000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 95.12861566051969
+          },
+          "fans_score": {
+            "score": 94.78078800964381
+          },
+          "product_score": {
+            "score": 93.2340885714319
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 2500,
+            "sale_high": 5000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 21,
+          "order_low": 50,
+          "order_high": 75,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "好时髦的颜色！真的好慵懒啊谁懂！！#我的口红日记 #口红试色",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-24"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001270",
+          "author_id": 0,
+          "nickname": "示例用户0047",
+          "avatar": "",
+          "fans_num": 4863707,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001271"
+        },
+        "author_tag": {
+          "work_cate": [
+            "颜值"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "可在达人主页查看联系方式",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 357489,
+          "sale_status": 0,
+          "sale_low": 100000,
+          "sale_high": 250000,
+          "GPM_status": 0,
+          "GPM_low": 100,
+          "GPM_high": 500,
+          "watching_times": 2221207,
+          "all_live_num_30d": 5
+        },
+        "author_video": {
+          "play_median": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "video_sale_status": 2,
+          "video_sale_low": 0,
+          "video_sale_high": 0,
+          "watching_times": 8,
+          "all_video_num_30d": 0
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 1,
+            "value": "-",
+            "price_type": 1
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 1000000,
+          "sale_d30_high": 2500000,
+          "main_sale_type": "纯直播",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 94.72753616544611
+          },
+          "fans_score": {
+            "score": 94.15442368450402
+          },
+          "product_score": {
+            "score": 92.82997305748823
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "live_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 750000,
+            "sale_high": 1000000
+          },
+          "video_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 250000,
+            "sale_high": 500000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 105,
+          "order_low": 5000,
+          "order_high": 7500,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "“那就让他们永远闭嘴吧”@许浩晨",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "",
+          "im_status": 4,
+          "im_hover_text": ""
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001272",
+          "author_id": 0,
+          "nickname": "示例用户0048",
+          "avatar": "",
+          "fans_num": 204972,
+          "gender": 0,
+          "city": "",
+          "author_level": 4,
+          "avatar_big": "",
+          "aweme_id": "1000001273"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "可在达人主页查看联系方式",
+          "high_reply": "",
+          "invitation_status": 5,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": true,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 305,
+          "sale_status": 1,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 338,
+          "all_live_num_30d": 1
+        },
+        "author_video": {
+          "play_median": 3538,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "video_sale_status": 1,
+          "video_sale_low": 0,
+          "video_sale_high": 0,
+          "watching_times": 1707164,
+          "all_video_num_30d": 51
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 1,
+            "value": "-",
+            "price_type": 1
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 1,
+          "sale_d30_low": 0,
+          "sale_d30_high": 0,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 90.56234609906426
+          },
+          "fans_score": {
+            "score": 81.80416130567153
+          },
+          "product_score": {
+            "score": 93.17975476017607
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 1
+        },
+        "author_window": {
+          "product_num": 25,
+          "order_low": 0,
+          "order_high": 0,
+          "status": 1
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "蓄光真的很会#温和清洁 #沐浴蜜 #蓄光沐浴蜜 #蓄光 #浴室好物",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001274",
+          "author_id": 0,
+          "nickname": "示例用户0049",
+          "avatar": "",
+          "fans_num": 342763,
+          "gender": 0,
+          "city": "",
+          "author_level": 6,
+          "avatar_big": "",
+          "aweme_id": "1000001275"
+        },
+        "author_tag": {
+          "work_cate": [
+            "颜值"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 186014,
+          "sale_status": 1,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 2062852,
+          "all_live_num_30d": 8
+        },
+        "author_video": {
+          "play_median": 81059,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "video_sale_status": 1,
+          "video_sale_low": 0,
+          "video_sale_high": 0,
+          "watching_times": 4337048,
+          "all_video_num_30d": 13
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 1,
+          "sale_d30_low": 0,
+          "sale_d30_high": 0,
+          "main_sale_type": "直播为主",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 94.79596556067986
+          },
+          "fans_score": {
+            "score": 88.29316146146935
+          },
+          "product_score": {
+            "score": 97.54079788703466
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "live_total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 1,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 1
+        },
+        "author_window": {
+          "product_num": 283,
+          "order_low": 0,
+          "order_high": 0,
+          "status": 1
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "再分享一次！B01真的很好看！#今日妆容 #口红试色 #fyp",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          },
+          "latest_imageText": {
+            "title": "迎接更美好的28岁。HBD to meeeee！愿望成真 快乐万岁#生日",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-09",
+            "pics": [
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample"
+            ]
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV6-LV7 的达人发起邀约带货次数上限为 0/500，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001276",
+          "author_id": 0,
+          "nickname": "示例用户0050",
+          "avatar": "",
+          "fans_num": 13858,
+          "gender": 0,
+          "city": "",
+          "author_level": 2,
+          "avatar_big": "",
+          "aweme_id": "1000001277"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "个护家清"
+          ],
+          "dark_horse": "",
+          "contact_icon": "可在达人主页查看联系方式",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 0,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 10000,
+          "video_sale_high": 25000,
+          "watching_times": 898226,
+          "all_video_num_30d": 0
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 1,
+            "value": "-",
+            "price_type": 1
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 75000,
+          "sale_d30_high": 100000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 93.13376526450742
+          },
+          "fans_score": {
+            "score": 94.22975488622446
+          },
+          "product_score": {
+            "score": 89.22966900961967
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 75000,
+            "sale_high": 100000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 75000,
+            "sale_high": 100000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100,
+            "sale_high": 250
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 2,
+          "order_low": 0,
+          "order_high": 25,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "超模粉底液无美颜无滤镜分享！#粉底液 #超模粉底液 #lordberry",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "",
+            "date_create": "2024-02-19"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV2-LV3 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001278",
+          "author_id": 0,
+          "nickname": "示例用户0051",
+          "avatar": "",
+          "fans_num": 61960,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001279"
+        },
+        "author_tag": {
+          "work_cate": [
+            "其他"
+          ],
+          "main_cate": [
+            "滋补保健"
+          ],
+          "dark_horse": "美妆",
+          "contact_icon": "可在达人主页查看联系方式",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 9193,
+          "GPM_status": 0,
+          "GPM_low": 100,
+          "GPM_high": 500,
+          "video_sale_status": 0,
+          "video_sale_low": 1000,
+          "video_sale_high": 2500,
+          "watching_times": 5974906,
+          "all_video_num_30d": 51
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 500000,
+          "sale_d30_high": 750000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 81.05530292173165
+          },
+          "fans_score": {
+            "score": 81.72029685343465
+          },
+          "product_score": {
+            "score": 72.1182200511767
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 7500,
+            "sale_high": 10000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 67,
+          "order_low": 100,
+          "order_high": 250,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "每天饭已经不好好吃了，基础的维生素还是很有必要补充起来",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          },
+          "latest_imageText": {
+            "title": "这抖音做不下去了嘻嘻！只要一开始爆就下架",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-25",
+            "pics": [
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample"
+            ]
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001280",
+          "author_id": 0,
+          "nickname": "示例用户0052",
+          "avatar": "",
+          "fans_num": 193524,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001281"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆",
+            "个护家清"
+          ],
+          "dark_horse": "滋补保健",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率中"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 26791,
+          "GPM_status": 0,
+          "GPM_low": 100,
+          "GPM_high": 500,
+          "video_sale_status": 0,
+          "video_sale_low": 10000,
+          "video_sale_high": 25000,
+          "watching_times": 9016114,
+          "all_video_num_30d": 7
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 1,
+            "value": "-",
+            "price_type": 1
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 1000000,
+          "sale_d30_high": 2500000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 92.27823998577703
+          },
+          "fans_score": {
+            "score": 81.77239134407118
+          },
+          "product_score": {
+            "score": 97.01756225633805
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 5000,
+            "sale_high": 7500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 31,
+          "order_low": 50,
+          "order_high": 75,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "200一张的面膜凭什么让身边姐妹全都入坑！冰白面膜为什么这么火！#奥伦纳素   #护肤  #面膜",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "",
+          "im_status": 4,
+          "im_hover_text": ""
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001282",
+          "author_id": 0,
+          "nickname": "示例用户0053",
+          "avatar": "",
+          "fans_num": 32420,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001283"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆",
+            "钟表配饰"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 2154,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "video_sale_status": 0,
+          "video_sale_low": 7500,
+          "video_sale_high": 10000,
+          "watching_times": 2125009,
+          "all_video_num_30d": 47
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 1000000,
+          "sale_d30_high": 2500000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 92.17498541036647
+          },
+          "fans_score": {
+            "score": 81.70226183766567
+          },
+          "product_score": {
+            "score": 96.84265281596329
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 10000,
+            "sale_high": 25000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 37,
+          "GPM_status": 1,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 38,
+          "order_low": 0,
+          "order_high": 0,
+          "status": 1
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "优美的体态是每一个气质美女标配！#自用好物分享 #改善含胸驼背 #开肩美背 #体态纠正",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001284",
+          "author_id": 0,
+          "nickname": "示例用户0054",
+          "avatar": "",
+          "fans_num": 8571664,
+          "gender": 0,
+          "city": "",
+          "author_level": 6,
+          "avatar_big": "",
+          "aweme_id": "1000001285"
+        },
+        "author_tag": {
+          "work_cate": [
+            "其他"
+          ],
+          "main_cate": [
+            "美妆",
+            "服饰内衣",
+            "运动户外"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 233173,
+          "sale_status": 0,
+          "sale_low": 1000000,
+          "sale_high": 2500000,
+          "GPM_status": 0,
+          "GPM_low": 1000,
+          "GPM_high": 0,
+          "watching_times": 877891,
+          "all_live_num_30d": 2
+        },
+        "author_video": {
+          "play_median": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "video_sale_status": 2,
+          "video_sale_low": 0,
+          "video_sale_high": 0,
+          "watching_times": 592,
+          "all_video_num_30d": 0
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 2500000,
+          "sale_d30_high": 5000000,
+          "main_sale_type": "纯直播",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 91.7076692137005
+          },
+          "fans_score": {
+            "score": 81.79244584937369
+          },
+          "product_score": {
+            "score": 95.73402925871046
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 2500000,
+            "sale_high": 5000000
+          },
+          "live_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "video_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500000,
+            "sale_high": 750000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 140,
+          "order_low": 5000,
+          "order_high": 7500,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "25岁以上毛孔粗大的小伙伴欢迎围观#毛孔精华",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "",
+          "im_status": 4,
+          "im_hover_text": ""
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001286",
+          "author_id": 0,
+          "nickname": "示例用户0055",
+          "avatar": "",
+          "fans_num": 4436851,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001287"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "无回复"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 65255,
+          "sale_status": 0,
+          "sale_low": 50,
+          "sale_high": 75,
+          "GPM_status": 0,
+          "GPM_low": 0,
+          "GPM_high": 5,
+          "watching_times": 77880,
+          "all_live_num_30d": 1
+        },
+        "author_video": {
+          "play_median": 0,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 25000,
+          "video_sale_high": 50000,
+          "watching_times": 14057806,
+          "all_video_num_30d": 0
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 1,
+            "value": "-",
+            "price_type": 1
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 750000,
+          "sale_d30_high": 1000000,
+          "main_sale_type": "短视频为主",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 97.47596105730574
+          },
+          "fans_score": {
+            "score": 94.44908723979172
+          },
+          "product_score": {
+            "score": 98.70840116306366
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 750000,
+            "sale_high": 1000000
+          },
+          "live_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500,
+            "sale_high": 750
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 750000,
+            "sale_high": 1000000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 78,
+          "order_low": 1000,
+          "order_high": 2500,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "你不管理表情，表情不管你 #表情管理",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001288",
+          "author_id": 0,
+          "nickname": "示例用户0056",
+          "avatar": "",
+          "fans_num": 320730,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001289"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "智能家居",
+            "食品饮料"
+          ],
+          "dark_horse": "食品饮料",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 5499,
+          "GPM_status": 0,
+          "GPM_low": 100,
+          "GPM_high": 500,
+          "video_sale_status": 0,
+          "video_sale_low": 5000,
+          "video_sale_high": 7500,
+          "watching_times": 6562904,
+          "all_video_num_30d": 43
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 1000000,
+          "sale_d30_high": 2500000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 77.76927799230452
+          },
+          "fans_score": {
+            "score": 72.24136501028862
+          },
+          "product_score": {
+            "score": 72.1884449748967
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 1000000,
+            "sale_high": 2500000
+          },
+          "image_text_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100,
+            "sale_high": 250
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 10000,
+            "sale_high": 25000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 1,
+          "watching_times": 4980,
+          "GPM_status": 0,
+          "GPM_low": 1000,
+          "GPM_high": 0,
+          "sale_low": 100,
+          "sale_high": 250,
+          "all_image_text_num_30d": 1,
+          "sale_status": 0
+        },
+        "author_window": {
+          "product_num": 72,
+          "order_low": 100,
+          "order_high": 250,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "不会穿搭买套装不会出错#开春搭配 #穿出高级感 #早春穿搭 #春季新品",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          },
+          "latest_imageText": {
+            "title": "送男朋友返校老师问我哪个班的。好一个#学院风 #开春搭配 #ootd穿搭 #返校 #平价女装",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-25",
+            "pics": [
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample",
+              "https://example.invalid/assets/sample"
+            ]
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001290",
+          "author_id": 0,
+          "nickname": "示例用户0057",
+          "avatar": "",
+          "fans_num": 558775,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001291"
+        },
+        "author_tag": {
+          "work_cate": [
+            "游戏"
+          ],
+          "main_cate": [
+            "个护家清",
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 1896848,
+          "GPM_status": 0,
+          "GPM_low": 10,
+          "GPM_high": 50,
+          "video_sale_status": 0,
+          "video_sale_low": 75000,
+          "video_sale_high": 100000,
+          "watching_times": 18934171,
+          "all_video_num_30d": 1
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 750000,
+          "sale_d30_high": 1000000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 91.5406956210427
+          },
+          "fans_score": {
+            "score": 93.85597257175169
+          },
+          "product_score": {
+            "score": 85.98023382428802
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 750000,
+            "sale_high": 1000000
+          },
+          "live_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 500,
+            "sale_high": 750
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 750000,
+            "sale_high": 1000000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 10000,
+            "sale_high": 25000
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 12,
+          "order_low": 100,
+          "order_high": 250,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "既然决定了那就祝自己手术顺利#整容 #郑大钱的日常 @郑燕姿的朋友圈",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-25"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001292",
+          "author_id": 0,
+          "nickname": "示例用户0058",
+          "avatar": "",
+          "fans_num": 519853,
+          "gender": 0,
+          "city": "",
+          "author_level": 3,
+          "avatar_big": "",
+          "aweme_id": "1000001293"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "美妆",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 1436,
+          "sale_status": 0,
+          "sale_low": 5000,
+          "sale_high": 7500,
+          "GPM_status": 0,
+          "GPM_low": 1000,
+          "GPM_high": 0,
+          "watching_times": 7415,
+          "all_live_num_30d": 3
+        },
+        "author_video": {
+          "play_median": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "video_sale_status": 2,
+          "video_sale_low": 0,
+          "video_sale_high": 0,
+          "watching_times": 1362,
+          "all_video_num_30d": 0
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 10000,
+          "sale_d30_high": 25000,
+          "main_sale_type": "纯直播",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 95.09499843724802
+          },
+          "fans_score": {
+            "score": 88.00173015506384
+          },
+          "product_score": {
+            "score": 98.43198418439042
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 10000,
+            "sale_high": 25000
+          },
+          "live_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 10000,
+            "sale_high": 25000
+          },
+          "video_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 0,
+          "order_low": 0,
+          "order_high": 0,
+          "status": 2
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "文案不重要！！看图！！！早上九点直播间不见不散老婆们！！！#好皮肤养出来 #正确护肤  #拯救痘痘肌 #溪木源 #把价格打下来",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-23"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV2-LV3 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001294",
+          "author_id": 0,
+          "nickname": "示例用户0059",
+          "avatar": "",
+          "fans_num": 293773,
+          "gender": 0,
+          "city": "",
+          "author_level": 4,
+          "avatar_big": "",
+          "aweme_id": "1000001295"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "滋补保健",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 6260,
+          "GPM_status": 0,
+          "GPM_low": 50,
+          "GPM_high": 100,
+          "video_sale_status": 0,
+          "video_sale_low": 5000,
+          "video_sale_high": 7500,
+          "watching_times": 1004721,
+          "all_video_num_30d": 1
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 100000,
+          "sale_d30_high": 250000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 89.69749299412702
+          },
+          "fans_score": {
+            "score": 80.94816385307227
+          },
+          "product_score": {
+            "score": 91.92363476789271
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 250,
+            "sale_high": 500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 2,
+          "order_low": 0,
+          "order_high": 25,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "不管怎么熬夜发疯，还是美到发光，是谁羡慕了！#熬夜#肤如云FOFOIN#肤如云胶原蛋白肽#胶原蛋白肽#好物分享",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-24"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001296",
+          "author_id": 0,
+          "nickname": "示例用户0060",
+          "avatar": "",
+          "fans_num": 1065163,
+          "gender": 0,
+          "city": "",
+          "author_level": 4,
+          "avatar_big": "",
+          "aweme_id": "1000001297"
+        },
+        "author_tag": {
+          "work_cate": [
+            "时尚"
+          ],
+          "main_cate": [
+            "个护家清",
+            "服饰内衣"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 1,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "无回复"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 5515,
+          "GPM_status": 0,
+          "GPM_low": 100,
+          "GPM_high": 500,
+          "video_sale_status": 0,
+          "video_sale_low": 2500,
+          "video_sale_high": 5000,
+          "watching_times": 978491,
+          "all_video_num_30d": 2
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          },
+          "effective_invite_num": 1
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 50000,
+          "sale_d30_high": 75000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 82.18514418519587
+          },
+          "fans_score": {
+            "score": 65.87546491198067
+          },
+          "product_score": {
+            "score": 86.95273659111695
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 50000,
+            "sale_high": 75000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 50000,
+            "sale_high": 75000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 250,
+            "sale_high": 500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 4,
+          "order_low": 0,
+          "order_high": 25,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "说好的素颜局，闺蜜皮肤整这么嫩你也真是吃到好的了！#修护#闺蜜#雅顿金胶#修护精华油",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-26"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      },
+      {
+        "author_base": {
+          "uid": "1000001298",
+          "author_id": 0,
+          "nickname": "示例用户0061",
+          "avatar": "",
+          "fans_num": 1066106,
+          "gender": 0,
+          "city": "",
+          "author_level": 5,
+          "avatar_big": "",
+          "aweme_id": "1000001299"
+        },
+        "author_tag": {
+          "work_cate": [
+            "二次元"
+          ],
+          "main_cate": [
+            "美妆"
+          ],
+          "dark_horse": "",
+          "contact_icon": "",
+          "high_reply": "",
+          "invitation_status": 0,
+          "invite_status": 0,
+          "satisfy_requirement": 2,
+          "already_cooperated": false,
+          "is_star": false,
+          "high_response_rate": "回复率低"
+        },
+        "author_contact": {
+          "phone": "",
+          "wechat": "",
+          "lark": "",
+          "douyin": ""
+        },
+        "author_live": {
+          "watching_number": 0,
+          "sale_status": 2,
+          "sale_low": 0,
+          "sale_high": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "watching_times": 0,
+          "all_live_num_30d": 0
+        },
+        "author_video": {
+          "play_median": 24080,
+          "GPM_status": 0,
+          "GPM_low": 100,
+          "GPM_high": 500,
+          "video_sale_status": 0,
+          "video_sale_low": 2500,
+          "video_sale_high": 5000,
+          "watching_times": 658546,
+          "all_video_num_30d": 2
+        },
+        "author_conf": {
+          "sale_requirement": {
+            "type": 0,
+            "value": "",
+            "price_type": 0
+          }
+        },
+        "author_score": {
+          "expr_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "product_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "logistics_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          },
+          "service_score": {
+            "score": 0,
+            "level": "",
+            "percentage": 0
+          }
+        },
+        "author_sale": {
+          "sale_status": 0,
+          "sale_d30_low": 100000,
+          "sale_d30_high": 250000,
+          "main_sale_type": "纯短视频",
+          "promotion_num": 0,
+          "cooperate_content_num": 0,
+          "cooperate_product_num": 0
+        },
+        "matching_score": {
+          "matching_score": {
+            "score": 90.31211656107111
+          },
+          "fans_score": {
+            "score": 80.88565972887079
+          },
+          "product_score": {
+            "score": 93.33807923548073
+          },
+          "history_cooperation_score": {
+            "score": 100
+          }
+        },
+        "sale_info": {
+          "total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "live_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "video_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 100000,
+            "sale_high": 250000
+          },
+          "image_text_total_sales": {
+            "sale_status": 2,
+            "sale_value": 0,
+            "sale_low": 0,
+            "sale_high": 0
+          },
+          "window_total_sales": {
+            "sale_status": 0,
+            "sale_value": 0,
+            "sale_low": 250,
+            "sale_high": 500
+          }
+        },
+        "author_image_text": {
+          "image_text_num": 0,
+          "watching_times": 0,
+          "GPM_status": 2,
+          "GPM_low": 0,
+          "GPM_high": 0,
+          "sale_low": 0,
+          "sale_high": 0,
+          "all_image_text_num_30d": 0,
+          "sale_status": 2
+        },
+        "author_window": {
+          "product_num": 4,
+          "order_low": 0,
+          "order_high": 25,
+          "status": 0
+        },
+        "author_crm": {
+          "is_join": false
+        },
+        "latest_content": {
+          "latest_video": {
+            "title": "你们有什么一直在用，用了很多年依然觉得好用的东西吗#彩妆工具 #好物分享 #红地球",
+            "preview_pic": "https://example.invalid/assets/sample",
+            "content_url": "https://example.invalid/assets/sample",
+            "date_create": "2024-02-24"
+          }
+        },
+        "author_connection": {
+          "rule_link": "https://example.invalid/assets/sample",
+          "im_status": 1,
+          "im_hover_text": "本周向 LV4-LV5 的达人发起邀约带货次数上限为 0/3000，各等级达人建联上限可"
+        }
+      }
+    ],
+    "total": 2000,
+    "event_track_log_id": "1000001300"
+  },
+  "log_id": "1000001300",
+  "msg": "",
+  "st": 0
+}

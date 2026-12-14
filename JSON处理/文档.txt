@@ -1,0 +1,145 @@
+{
+    "code": 200,
+    "message": "success",
+    "data": {
+        "d": {
+            "charset": "UTF-8",
+            "format": "JSON",
+            "biz_content": {
+                "list": [
+                    {
+                        "key": "Rand_Uow2DNJXvIFJnIt",
+                        "value": "支付问题",
+                        "parent_key": "question_type",
+                        "category": "feedback",
+                        "level": 1,
+                        "status": 1,
+                        "updated_at": "2024-01-12 17:12:01",
+                        "updated_by": "李四",
+                        "timeliness": 0,
+                        "parent_value": "问题类型",
+                        "child": [
+                            {
+                                "key": "Rand_uqipcqiqrPqeo7h",
+                                "value": "商城支付问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-05-14 09:38:46",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_Uow2DNJXvIFJnIt",
+                                "parent_value": "支付问题",
+                                "uniq_param": 34
+                            },
+                            {
+                                "key": "Rand_G6uVzinBKFjmbvP",
+                                "value": "充值支付问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 16:06:55",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_Uow2DNJXvIFJnIt",
+                                "parent_value": "支付问题",
+                                "uniq_param": 35
+                            },
+                            {
+                                "key": "Rand_5ivZkIUYrW5lYdx",
+                                "value": "购买皮肤支付问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 16:07:07",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_Uow2DNJXvIFJnIt",
+                                "parent_value": "支付问题",
+                                "uniq_param": 36
+                            }
+                        ],
+                        "uniq_param": "\/"
+                    },
+                    {
+                        "key": "Rand_u0VTPPzRD7B6Vsu",
+                        "value": "登录问题",
+                        "parent_key": "question_type",
+                        "category": "feedback",
+                        "level": 1,
+                        "status": 1,
+                        "updated_at": "2024-01-12 16:05:55",
+                        "updated_by": "李四",
+                        "timeliness": 0,
+                        "parent_value": "问题类型",
+                        "child": [
+                            {
+                                "key": "Rand_wNRRfyDTKyippLy",
+                                "value": "PC登录问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 16:07:16",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_u0VTPPzRD7B6Vsu",
+                                "parent_value": "登录问题",
+                                "uniq_param": 37
+                            },
+                            {
+                                "key": "Rand_FZQcu6RCmNsTi3E",
+                                "value": "安卓登录问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 16:07:40",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_u0VTPPzRD7B6Vsu",
+                                "parent_value": "登录问题",
+                                "uniq_param": 38
+                            },
+                            {
+                                "key": "Rand_CuyjVhGfyOQQ8sF",
+                                "value": "IOS登录问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 16:07:53",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_u0VTPPzRD7B6Vsu",
+                                "parent_value": "登录问题",
+                                "uniq_param": 39
+                            },
+                            {
+                                "key": "Rand_I5TNtHKVabEHwO7",
+                                "value": "无法找回密码",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 16:08:06",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_u0VTPPzRD7B6Vsu",
+                                "parent_value": "登录问题",
+                                "uniq_param": 40
+                            },
+                            {
+                                "key": "Rand_nSYA69eO25S9kZW",
+                                "value": "发送验证码问题",
+                                "status": 1,
+                                "level": 2,
+                                "timeliness": 0,
+                                "updated_at": "2024-01-12 17:34:08",
+                                "updated_by": "李四",
+                                "parent_key": "Rand_u0VTPPzRD7B6Vsu",
+                                "parent_value": "登录问题",
+                                "uniq_param": 49
+                            }
+                        ],
+                        "uniq_param": "\/"
+                    }
+                ],
+                "total": 2,
+                "page": 1,
+                "page_size": 20
+            }
+        },
+        "ts": "1718879707"
+    },
+    "server_time": "2024-06-20 18:35:07"
+}

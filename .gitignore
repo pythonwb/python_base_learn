@@ -1,0 +1,28 @@
+# Python 依赖与生成文件
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# 本地认证信息：示例配置不包含真实值
+.env
+.env.*
+!.env.example
+!.env.sample
+credentials.json
+*.pem
+*.key
+
+# IDE 个人状态和数据库连接配置
+.idea/
+.ipynb_checkpoints/
+
+# 工具运行状态可能包含个人路径和会话信息
+.omc/
+
+# 本次检查的临时工作记录
+/task_plan.md
+/findings.md
+/progress.md
